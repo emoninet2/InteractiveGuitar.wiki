@@ -1,4 +1,4 @@
-# My menu
+# Menu
 * [Home][home]
 * [Interactive Circuit Board Design][pcbDesign]
 * [Boot Image installation][bootImgInstall]
