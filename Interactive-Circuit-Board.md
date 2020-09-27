@@ -17,7 +17,7 @@ The circuit board has two segments that are bridged with connecting wires. The P
 3. The second half segment of the board stacks on top of the Bela and also accommodates the Darlington array for driving strip led.
 4. The two segments are bridged by connecting wires. The layout design may complain about unconnected tracks between the boards for ground (GND), 5V power supply, and 3.3V power supply. However, the bridge cable will ensure the connection of these between the two segments of the board 
 
-<img src="https://github.com/emoninet2/InteractiveGuitar/blob/master/documentation/pcbLayout.png" width="400">
+<img src="https://github.com/emoninet2/InteractiveGuitar/blob/master/documentation/pcbLayout.png" width="600">
 
 # Exporting the Gerber files
 The Gerber files can be generated in KiCAD. 
@@ -25,7 +25,7 @@ The Gerber files can be generated in KiCAD.
 2.	Click on File > Plot
 3.	A window opens up prompting the layers to be plotted and the output directory. Choose the output directory where the gerber and drill files are to be generated. Select the included layers. The required layers are F.Cu, B.Cu, F.SilkS, B.SilkS, F.Mask, B.Mask, Edge.Cuts. Click on Plot. Also generate the drill files by clicking on the ‘Generate Drill Files’ button. 
 
-<img src="https://github.com/emoninet2/InteractiveGuitar/blob/master/documentation/kicadPlot.png" width="400">
+<img src="https://github.com/emoninet2/InteractiveGuitar/blob/master/documentation/kicadPlot.png" width="500">
 
 4.	The gerber and drill files should be available in the selected directory. Compress the folder to a zip file. 
 # Placing the order for the PCB
@@ -35,7 +35,7 @@ The Gerber files can be generated in KiCAD.
 3. Depending on the manufacturer, the design may be considered as 2 separate designs you can be quoted a slightly higher price. 
 4. JLCPCB allows you to upload the gerber files and automatically determine the parameters such as the number of layers, and the dimension of the board. 
 Click on ‘Add your gerber file’ and add the zip file created. The parameters for layers and dimensions should be automatically filled. Choose the PCB quantity that needs to be ordered. Since the board design has two segments, the PCB manufacturing company usually considers the design to consist of 2 separate design which may also be charged extra. Most of the other settings can be kept at default, such as the PCB Thickness being 1.6 and the PCB Material Type being FR4-StandardTg 130-140C.  Order a stencil if needed by checking the ‘Order together with PCB’. 
-<img src="https://github.com/emoninet2/InteractiveGuitar/blob/master/documentation/jlcpcbOrder.png" width="400">
+<img src="https://github.com/emoninet2/InteractiveGuitar/blob/master/documentation/jlcpcbOrder.png" width="600">
 
 
 5. The remaining parameters can be adjusted manually, such as the thickness of the copper, the color of the solder mask, etc. 
