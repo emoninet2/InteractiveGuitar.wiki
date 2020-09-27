@@ -2,10 +2,30 @@
 The interaction circuit board is an extension of the bela consisting of an electret microphone, an accelerometer, IR proximity, and RGB LED and a strip LED driver. 
 
 
-<img src="https://github.com/emoninet2/InteractiveGuitar/blob/master/documentation/pcbFabricated.jpg" width="1024">
 
 
-<img src="https://github.com/emoninet2/InteractiveGuitar/blob/master/documentation/pcbRendered.jpg" width="400">
+<table>
+    <thead>
+        <tr>
+            <th>PCB Segment</th>
+            <th>Components accomodated</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td rowspan=4><img src="https://github.com/emoninet2/InteractiveGuitar/blob/master/documentation/pcbRendered.jpg" width="400"></td>
+            <td rowspan=2><b>Sensor Board</b> <br> 1. Electret microphone <br> 2. ADXL33y accelerometer <br> 3. RGB LED <br> 4. Connector header</td>
+        </tr>
+        <tr>
+        </tr>
+        <tr>
+            <td rowspan=2><b>Bela stack connector</b> <br> 1. Darlington Array for strip LED <br> 2. Connector header</td>
+        </tr>
+        <tr>
+        </tr>
+    </tbody>
+</table>
+
 
 The circuit board has two segments that are bridged with connecting wires. The PCB design has both the segments fabricated together connected by drill-bits that can be separated by breaking the board. Once the board is broken, the edge of the boards can be smoothed by filing.
 ![](https://github.com/emoninet2/InteractiveGuitar/blob/master/documentation/drillBits.png )
@@ -92,6 +112,13 @@ Below is the reflow profile for the ChipQuick SMD291SNL50T3. We can infer that t
 10. Inspect under the microscope for any solder bridge or tombstoning. Solder bridges are usually formed between adjacent pins of an IC can be removed by using a solder wick. 
 <img src="https://github.com/emoninet2/InteractiveGuitar/blob/master/documentation/reflowProfile.png" width="600">
 11. Hand solder the through-hole components such as the electret microphone and the pin-row connections.
+
+
+<img src="https://github.com/emoninet2/InteractiveGuitar/blob/master/documentation/pcbFabricated.jpg" width="1024">
+
+
+
+
 
 
 
