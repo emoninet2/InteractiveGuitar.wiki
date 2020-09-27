@@ -88,10 +88,10 @@ Click on ‘Add your gerber file’ and add the zip file created. The parameters
 
 8. Place the entire PCB in the reflow oven.
 Below is the reflow profile for the ChipQuick SMD291SNL50T3. We can infer that the Phase 1 temperature and time are 175-degree Celsius for 90 seconds respectively and phase 2 temperature and time are 249 degrees Celsius for 60 seconds. These profiles can be set in the reflow oven. If you are using a different solder paste, look into the manufacturer's datasheet to find the reflow profiles.
-9. Once the reflow is completed, let the board cooldown. The SMD parts should now be soldered onto the board.
+9. Once the reflow is completed, let the board cool down. The SMD parts should now be soldered onto the board.
 10. Inspect under the microscope for any solder bridge or tombstoning. Solder bridges are usually formed between adjacent pins of an IC can be removed by using a solder wick. 
 <img src="https://github.com/emoninet2/InteractiveGuitar/blob/master/documentation/reflowProfile.png" width="600">
-
+11. Hand solder the through-hole components such as the electret microphone and the pin-row connections.
 
 
 
