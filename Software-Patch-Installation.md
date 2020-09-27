@@ -12,7 +12,7 @@ Name your project and click on the development language as PureData. Click on Cr
 
 <img src="https://github.com/emoninet2/InteractiveGuitar/blob/master/documentation/IDE_03.PNG" width="600">
 
-Click on upload new file and upload the files from the patch folder
+Download the zip folder from [https://github.com/emoninet2/InteractiveGuitar/tree/master/Software](https://github.com/emoninet2/InteractiveGuitar/tree/master/Software) and extract it. Upload all the files from the extracted folder by clicking on upload file. Bela IDE does not support uploading multiple files at once, so each file needs to be uploaded individually.
 
 <img src="https://github.com/emoninet2/InteractiveGuitar/blob/master/documentation/IDE_04.PNG" width="600">
 
