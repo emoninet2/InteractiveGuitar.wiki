@@ -21,20 +21,20 @@ The circuit board has two segments that are bridged with connecting wires. The P
 
 # Exporting the Gerber files
 The Gerber files can be generated in KiCAD. 
-1)	Open the PCB layout
-2)	Click on File > Plot
-3)	A window opens up prompting the layers to be plotted and the output directory. Choose the output directory where the gerber and drill files are to be generated. Select the included layers. The required layers are F.Cu, B.Cu, F.SilkS, B.SilkS, F.Mask, B.Mask, Edge.Cuts. Click on Plot. Also generate the drill files by clicking on the ‘Generate Drill Files’ button. 
+1.	Open the PCB layout
+2.	Click on File > Plot
+3.	A window opens up prompting the layers to be plotted and the output directory. Choose the output directory where the gerber and drill files are to be generated. Select the included layers. The required layers are F.Cu, B.Cu, F.SilkS, B.SilkS, F.Mask, B.Mask, Edge.Cuts. Click on Plot. Also generate the drill files by clicking on the ‘Generate Drill Files’ button. 
 
 <img src="https://github.com/emoninet2/InteractiveGuitar/blob/master/documentation/kicadPlot.png" width="400">
 
-
+4.	The gerber and drill files should be available in the selected directory. Compress the folder to a zip file. 
 # Placing the order for the PCB
 
 1. Several PCB manufacturing companies offer low-cost fabrication of the PCB design, such as [JLCPCB](https://jlcpcb.com/?gclid=CjwKCAjw8MD7BRArEiwAGZsrBZ_bcsSYywPsVXm86LZ2K6K71jAb-Yvf59LeHQ20kBqNgHfGLWr55xoCKO0QAvD_BwE) and [PCBWay](https://www.pcbway.com/?adwgc=666&campaignid=172480651&adgroupid=8787904531&feeditemid=&targetid=aud-453960202066:kwd-96217560494&loc_physical_ms=1010826&matchtype=p&network=g&device=c&devicemodel=&creative=347469560617&keyword=pcbway&placement=&target=&adposition=&gclid=CjwKCAjw8MD7BRArEiwAGZsrBRhIH_h5HEFZORD6a-xCv74N5_IG9-_pEcg7W1ihn6NSIJiWbNKRjhoC__cQAvD_BwE)
 2. Each manufacturer requires you to upload your design files (Gerber and Drill file), which then undergoes a reviewing process to estimate the final manufacturing cost and also notify you of possible errors in the design file. 
 3. Depending on the manufacturer, the design may be considered as 2 separate designs you can be quoted a slightly higher price. 
 4. JLCPCB allows you to upload the gerber files and automatically determine the parameters such as the number of layers, and the dimension of the board. 
-
+Click on ‘Add your gerber file’ and add the zip file created. The parameters for layers and dimensions should be automatically filled. Choose the PCB quantity that needs to be ordered. Since the board design has two segments, the PCB manufacturing company usually considers the design to consist of 2 separate design which may also be charged extra. Most of the other settings can be kept at default, such as the PCB Thickness being 1.6 and the PCB Material Type being FR4-StandardTg 130-140C.  Order a stencil if needed by checking the ‘Order together with PCB’. 
 <img src="https://github.com/emoninet2/InteractiveGuitar/blob/master/documentation/jlcpcbOrder.png" width="400">
 
 
@@ -86,9 +86,10 @@ The Gerber files can be generated in KiCAD.
 
 <img src="https://github.com/emoninet2/InteractiveGuitar/blob/master/documentation/reflowOven.jpg" width="400">
 
-
+8. Place the entire PCB in the reflow oven.
 Below is the reflow profile for the ChipQuick SMD291SNL50T3. We can infer that the Phase 1 temperature and time are 175-degree Celsius for 90 seconds respectively and phase 2 temperature and time are 249 degrees Celsius for 60 seconds. These profiles can be set in the reflow oven. If you are using a different solder paste, look into the manufacturer's datasheet to find the reflow profiles.
-
+9. Once the reflow is completed, let the board cooldown. The SMD parts should now be soldered onto the board.
+10. Inspect under the microscope for any solder bridge or tombstoning. Solder bridges are usually formed between adjacent pins of an IC can be removed by using a solder wick. 
 <img src="https://github.com/emoninet2/InteractiveGuitar/blob/master/documentation/reflowProfile.png" width="600">
 
 
