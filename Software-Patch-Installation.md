@@ -1,1 +1,1 @@
-This page describes the patch installation
+The application script has been generally written as pureData (pd) patch. The patches are created in a host computer and then uploaded to the Bela platform over a web-based interface. PureData can be downloaded from [https://puredata.info/downloads](https://puredata.info/downloads). The patches created for the Interactive guitar can be found in the repository. However, the image flashed onto the SD card with the pre-installed patches can also be found in the repository. 
