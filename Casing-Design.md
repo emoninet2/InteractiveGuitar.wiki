@@ -25,7 +25,7 @@ The following documentation uses the example of using an Ultimaker 3 for printin
 
 <img src="https://github.com/emoninet2/InteractiveGuitar/blob/master/documentation/Cura_04.PNG" width="800">
 
-6. Click on 'Save to File' and save the file and a .gcode file should be saved to your desired directory location. 
+6. Click on 'Save to File' and save the file and a .gcode file should be saved to your desired directory location. If you intend to use the Ultimaker 3 with tough white PLA, the gcode file name 'UM3_IG_Casing_Base.gcode.gz' ([https://github.com/emoninet2/InteractiveGuitar/raw/master/Casing/UM3_IG_Casing_Base.gcode.gz](https://github.com/emoninet2/InteractiveGuitar/raw/master/Casing/UM3_IG_Casing_Base.gcode.gz)) can be used directly. 
 7. Copy the gcode file to an USB storage drive.
 8. Insert the USB storage drive to the USB port on the Ultimaker 3 printer.
 9. Use the knob on the Ultimaker 3 to select the menu to print and select the gcode file and start the print.
