@@ -47,9 +47,9 @@ The Gerber files can be generated in KiCAD.
 
 <img src="https://github.com/emoninet2/InteractiveGuitar/blob/master/documentation/kicadPlot.png" width="500">
 
-4.	The gerber and drill files should be available in the selected directory. Compress the folder to a zip file. 
-# Placing the order for the PCB
+4.	The gerber and drill files should be available in the selected directory. Compress the folder to a zip file. Alternatively, the zip file containing the gerber with drill files can be downloaded from this repository in the folder Board/Gerber.zip ([https://github.com/emoninet2/InteractiveGuitar/raw/master/Board/Gerber.zip](https://github.com/emoninet2/InteractiveGuitar/raw/master/Board/Gerber.zip))
 
+# Placing the order for the PCB. 
 1. Several PCB manufacturing companies offer low-cost fabrication of the PCB design, such as [JLCPCB](https://jlcpcb.com/?gclid=CjwKCAjw8MD7BRArEiwAGZsrBZ_bcsSYywPsVXm86LZ2K6K71jAb-Yvf59LeHQ20kBqNgHfGLWr55xoCKO0QAvD_BwE) and [PCBWay](https://www.pcbway.com/?adwgc=666&campaignid=172480651&adgroupid=8787904531&feeditemid=&targetid=aud-453960202066:kwd-96217560494&loc_physical_ms=1010826&matchtype=p&network=g&device=c&devicemodel=&creative=347469560617&keyword=pcbway&placement=&target=&adposition=&gclid=CjwKCAjw8MD7BRArEiwAGZsrBRhIH_h5HEFZORD6a-xCv74N5_IG9-_pEcg7W1ihn6NSIJiWbNKRjhoC__cQAvD_BwE)
 2. Each manufacturer requires you to upload your design files (Gerber and Drill file), which then undergoes a reviewing process to estimate the final manufacturing cost and also notify you of possible errors in the design file. 
 3. Depending on the manufacturer, the design may be considered as 2 separate designs you can be quoted a slightly higher price. 
